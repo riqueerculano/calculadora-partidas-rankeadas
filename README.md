@@ -40,13 +40,13 @@ Criar uma função que receba a quantidade de **vitórias** e **derrotas** de um
 Clone o repositório:
 
 ```
-git clone https://github.com/seu-usuario/calculadora-partidas-rankeadas.git
+git clone https://github.com/riqueerculano/calculadora-partidas-rankeadas.git
 
 ```
 Navegue até a pasta:
 
 ```
-cd calculadora-partidas-rankeadas
+cd calculadora-rankeadas
 
 ```
 Execute com Node.js:
